@@ -1,0 +1,7 @@
+{
+  "patient_name": "Sample Patient",
+  "origin_clinic": "Clinic A",
+  "destination": "General Hospital",
+  "department": "General Medicine",
+  "priority": "NORMAL"
+}
